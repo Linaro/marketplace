@@ -1,0 +1,19 @@
+{
+  "name": "linaro",
+  "interface": {
+    "displayName": "Linaro"
+  },
+  "plugins": [
+    {
+      "name": "lava",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://gitlab.com/lava/lavacli.git",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      }
+    }
+  ]
+}

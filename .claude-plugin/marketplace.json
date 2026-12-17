@@ -1,0 +1,22 @@
+{
+  "name": "linaro",
+  "owner": {
+    "name": "Linaro",
+    "url": "https://github.com/Linaro/marketplace"
+  },
+  "metadata": {
+    "description": "AI agent plugins from Linaro"
+  },
+  "plugins": [
+    {
+      "name": "lava",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://gitlab.com/lava/lavacli.git",
+        "path": "plugin"
+      },
+      "description": "Query and drive a LAVA (Linaro Automation and Validation Architecture) instance: jobs, logs, results, devices, device-types and workers, with failure triage prompts.",
+      "homepage": "https://gitlab.com/lava/lavacli"
+    }
+  ]
+}
