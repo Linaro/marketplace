@@ -5,6 +5,7 @@ Marketplace of the AI agent plugins published by Linaro.
 | Plugin | Description | Source |
 |--------|-------------|--------|
 | `lava` | Query and drive a [LAVA](https://docs.lavasoftware.org/) instance: jobs, logs, results, devices, device-types and workers. | [lavacli](https://gitlab.com/lava/lavacli/-/tree/master/plugin) |
+| `laa` | Drive a [LAA](https://hub.linaro.com/library/laa/laa) and the board connected to it: power, buttons, USB, serial consoles and files. | [laam](https://gitlab.com/Linaro/lava/appliance/laam/-/tree/main/plugin) |
 
 ## Install
 
@@ -13,6 +14,7 @@ In Claude Code:
 ```
 /plugin marketplace add Linaro/marketplace
 /plugin install lava@linaro
+/plugin install laa@linaro
 ```
 
 In Codex:

@@ -14,6 +14,17 @@
       "policy": {
         "installation": "AVAILABLE"
       }
+    },
+    {
+      "name": "laa",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://gitlab.com/Linaro/lava/appliance/laam.git",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      }
     }
   ]
 }

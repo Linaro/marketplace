@@ -17,6 +17,16 @@
       },
       "description": "Query and drive a LAVA (Linaro Automation and Validation Architecture) instance: jobs, logs, results, devices, device-types and workers, with failure triage prompts.",
       "homepage": "https://gitlab.com/lava/lavacli"
+    },
+    {
+      "name": "laa",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://gitlab.com/Linaro/lava/appliance/laam.git",
+        "path": "plugin"
+      },
+      "description": "Drive a LAA (Linaro Automation Appliance): power, buttons, USB, serial consoles, files and services of the board under test, with a guided prompt to enable a new device-type.",
+      "homepage": "https://gitlab.com/Linaro/lava/appliance/laam"
     }
   ]
 }
