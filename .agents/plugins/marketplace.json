@@ -25,6 +25,17 @@
       "policy": {
         "installation": "AVAILABLE"
       }
+    },
+    {
+      "name": "tuxsuite",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://gitlab.com/Linaro/tuxsuite.git",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      }
     }
   ]
 }

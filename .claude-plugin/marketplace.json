@@ -27,6 +27,16 @@
       },
       "description": "Drive a LAA (Linaro Automation Appliance): power, buttons, USB, serial consoles, files and services of the board under test, with a guided prompt to enable a new device-type.",
       "homepage": "https://gitlab.com/Linaro/lava/appliance/laam"
+    },
+    {
+      "name": "tuxsuite",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://gitlab.com/Linaro/tuxsuite.git",
+        "path": "plugin"
+      },
+      "description": "Build and test Linux kernels and Yocto/OE images at scale in the cloud with TuxSuite: submit builds, tests and plans, follow them, read logs and artifacts, and test a patch series.",
+      "homepage": "https://gitlab.com/Linaro/tuxsuite"
     }
   ]
 }
